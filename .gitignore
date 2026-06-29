@@ -4,6 +4,10 @@ node_modules/
 # Build output
 dist/
 
+# Release artifacts
+release/*.zip
+release/SHA256SUMS.txt
+
 # Environment files
 .env
 .env.*

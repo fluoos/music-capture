@@ -1,0 +1,28 @@
+{
+  "name": "ai-export-music",
+  "version": "1.0.0",
+  "description": "音乐捕获插件 — 捕获浏览器正在播放的音乐并下载到本地",
+  "scripts": {
+    "predev": "node scripts/generate-icons.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/generate-icons.mjs",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:nocheck": "vite build",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "overrides": {
+    "undici": "5.28.4"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "2.0.0",
+    "@types/chrome": "^0.0.268",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.13",
+    "vue-tsc": "^2.0.21"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "vue": "^3.4.27"
+  }
+}
